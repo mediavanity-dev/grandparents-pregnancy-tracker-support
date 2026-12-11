@@ -13,3 +13,7 @@ p{margin:0 0 12px}
 a{color:var(--acc)}
 .foot{margin-top:40px;padding-top:16px;border-top:1px solid var(--line)}
 .note{border-left:3px solid var(--acc);padding:2px 0 2px 12px}
+.box{margin:32px 0 0;padding:16px 20px;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+.topic{margin:20px 0;padding:14px 18px;background:var(--panel);border:1px solid var(--line);border-radius:10px}
+.topic h2{margin:0 0 6px}.topic p{margin:0 0 8px}.topic .src{font-size:.85rem;color:var(--mute);margin:0}
+ul>li,ol>li{margin-bottom:6px}
